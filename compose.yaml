@@ -1,0 +1,8 @@
+services:
+  kane:
+    build: .
+    ports:
+      - "8000:8000"
+    # To serve trained weights, mount a checkpoint directory at runtime:
+    # volumes:
+    #   - ./checkpoints:/app/checkpoints:ro

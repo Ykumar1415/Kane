@@ -1,0 +1,24 @@
+# Python bytecode and packaging artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Operating system files
+.DS_Store
+
+# Keep trainer checkpoints and local run artifacts out of version control.
+src/kane/train/checkpoints/
+runs/
+wandb/
+*.pt
+*.safetensors
+.python-version
